@@ -1,0 +1,15 @@
+{
+  "name": "better-bytes-reporter-example",
+  "version": "1.0.0",
+  "description": "Example usage of Better Bytes Reporter",
+  "scripts": {
+    "test": "JOB_NAME='Example Job' ENV='development' REPORTER_BASE_URL='http://localhost:3000' BBCLIENT_ID='example-client' playwright test",
+    "test:no-errors": "JOB_NAME='Example Job' ENV='development' REPORTER_BASE_URL='http://localhost:3000' BBCLIENT_ID='example-client' BBREPORT_OMIT_ERROR=1 playwright test",
+    "test:with-html": "JOB_NAME='Example Job' ENV='development' REPORTER_BASE_URL='http://localhost:3000' BBCLIENT_ID='example-client' BBREPORT_HTML_ENABLE=true BBREPORT_WWW_PATH=./www BBREPORT_BASE_URL=http://localhost:8080 playwright test",
+    "test:with-webhook": "JOB_NAME='Example Job' ENV='development' REPORTER_BASE_URL='http://localhost:3000' BBCLIENT_ID='example-client' BBREPORT_WEBHOOK_URL='https://webhook.site/cb680359-9575-428b-91d2-0c1563110102' BBREPORT_CLIENT_ID='test-client-id' playwright test",
+    "test:ui": "playwright test --ui"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0"
+  }
+}

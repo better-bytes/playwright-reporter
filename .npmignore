@@ -1,0 +1,10 @@
+src/
+tsconfig.json
+.gitignore
+example/
+*.log
+.DS_Store
+coverage/
+.env
+*.tsbuildinfo
+node_modules/
